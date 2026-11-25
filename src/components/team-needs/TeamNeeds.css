@@ -1,0 +1,36 @@
+/* team-needs */
+.team-needs {
+  background: var(--c-FAF8FF);
+}
+
+.team-tabs {
+  margin: 50px 0 28px;
+}
+
+.team-tabs .nav-link {
+  border: 1px solid #e6eef6;
+  border-radius: 50px;
+  background: var(--c-ffffff);
+  color: #102a48;
+  font-size: var(--fs-14);
+  font-weight: var(--fw-Medium);
+  padding: 6px 18px;
+  transition: background .25s ease, color .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+
+.team-tabs .nav-link:hover {
+  color: var(--c-0355AC);
+  transform: translateY(-2px);
+
+}
+.team-tabs.nav-pills .nav-link.active,
+.team-tabs.nav-pills .nav-link.active:hover {
+  background: var(--c-0355AC);
+  border-color: var(--c-0355AC);
+  color: var(--c-ffffff);
+  transform: none;
+  box-shadow: 1px 1px 4px 0px #00000033;
+
+}
+
+/* team-needs */
