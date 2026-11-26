@@ -213,8 +213,9 @@
   background: transparent;
   color: #505466;
   padding: 13px 10px;
-  font-size: 14px;
-  font-weight: 400;
+  font-size: var(--fs-18);
+  line-height: var(--lh-18);
+  font-weight: var(--fw-Medium);
   border-radius: 8px;
   cursor: pointer;
   transition: all 0.3s ease;

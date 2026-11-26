@@ -7,6 +7,9 @@ import Banner from './components/banner/Banner';
 import Footer from './components/footer/Footer';
 import Plan from './components/plan/Plan';
 import TeamNeeds from './components/team-needs/TeamNeeds';
+import Manage from './components/manage/Manage';
+import Benefits from './components/benefits/Benefits';
+import Faq from './components/faq/Faq';
 
 function App() {
 
@@ -302,6 +305,9 @@ function App() {
       <Banner />
       <Plan />
       <TeamNeeds />
+      <Manage />
+      <Benefits />
+      <Faq />
       <Footer />
     </div>
   );

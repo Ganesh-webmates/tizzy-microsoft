@@ -88,7 +88,7 @@ function Banner() {
                     </select>
                   </div>
     
-                  <button className="submit-btn" type="submit">Get Started <span aria-hidden="true"><i data-lucide="arrow-right" aria-label="arrow right icon"></i></span></button>
+                  <button className="submit-btn" type="submit">Get Started <span aria-hidden="true"> <ArrowUpRightIcon aria-label="arrow right icon" /></span></button>
                 </form>
                 <img className="workspace-character" src={mascot} alt="Mascot" />
               </div>
