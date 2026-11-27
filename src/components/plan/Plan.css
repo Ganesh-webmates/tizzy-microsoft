@@ -337,6 +337,26 @@
 .partner-switch {
   margin-top: 70px;
 }
+@media (max-width: 1600px) {
+  .partner-switch {
+    margin-top: 50px;
+}
+}
+@media (max-width: 1480px) {
+  .plan-tab {
+    padding: 8px 10px;
+  }
+  .workspace-plans-section .row.g-4 {
+    margin-top: 0;
+}
+.plan-card {
+  padding: 20px 20px 20px;
+}
+.plan-tabs {
+  padding: 4px;
+  margin: 12px auto 15px;
+}
+}
 @media (max-width: 991.98px) {
   .partner-switch-actions {
     margin-top: 22px;

@@ -1,4 +1,6 @@
 import './Banner.css';
+import Swiper from 'swiper';
+import 'swiper/css';
 import mascot from '../../assets/images/Mascot-01.png';
 import word from '../../assets/images/workspace-tools/Word.png';
 import excel from '../../assets/images/workspace-tools/Excel.png';

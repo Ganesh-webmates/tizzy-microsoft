@@ -318,6 +318,9 @@ p {
   font-weight: var(--fw-SemiBold);
   margin-bottom: 10px;
 }
+.section-spacing {
+  padding: 70px 0px;
+}
 .weight-Light {
   font-weight: var(--fw-Light);
 }
@@ -540,12 +543,18 @@ p {
     --lh-22: 26px;
     --lh-24: 28px;
     --lh-28: 34px;
-    --lh-32: 40px;
+    --lh-32: 36px;
     --lh-42: 50px;
     --lh-48: 48px;
     --lh-50: 50px;
     --lh-70: 56px;
   }
+  .section-spacing {
+    padding: 50px 0px;
+  }
+  .mt-5 {
+    margin-top: 1rem!important;
+}
 }
 @media (max-width: 1480px) {
   .container {
@@ -654,6 +663,12 @@ p {
   .container {
     max-width: 100%;
     padding: 0 15px;
+  }
+  .g-4, .gy-4 {
+    --bs-gutter-y: 0.5rem;
+  }
+  .g-4, .gx-4 {
+      --bs-gutter-x: 0.5rem;
   }
 }
 @media (max-width: 575.98px) {

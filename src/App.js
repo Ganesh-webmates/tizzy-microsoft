@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react';
 import $ from 'jquery'
-
 import './App.css';
+import Swiper from 'swiper';
+import 'swiper/css';
 import Header from './components/header/Header';
 import Banner from './components/banner/Banner';
 import Footer from './components/footer/Footer';
@@ -10,9 +11,8 @@ import TeamNeeds from './components/team-needs/TeamNeeds';
 import Manage from './components/manage/Manage';
 import Benefits from './components/benefits/Benefits';
 import Faq from './components/faq/Faq';
-
+import BusinessWorkspace from './components/business-workspace/BusinessWorkspace';
 function App() {
-
   useEffect(() => {
     // FIX HEADER ON SCROLL
     const handleHeaderScroll = () => {
@@ -261,6 +261,55 @@ function App() {
       syncFooterDropdowns
     );
     syncFooterDropdowns();
+    // WORKSPACE APPS SLIDER
+  let workspaceAppsSwiper;
+  const initWorkspaceAppsSlider = () => {
+    const sliderElement = document.querySelector('.workspace-apps-slider');
+    if (!sliderElement) return;
+    if (workspaceAppsSwiper) {
+      workspaceAppsSwiper.destroy(true, true);
+    }
+    workspaceAppsSwiper = new Swiper('.workspace-apps-slider', {
+      slidesPerView: 8,
+      spaceBetween: 30,
+      loop: true,
+      speed: 2000,
+  
+      autoplay: {
+          delay: 1000,
+          disableOnInteraction: false,
+          reverseDirection: true,
+      },
+  
+      breakpoints: {
+          0: {
+              slidesPerView: 4,
+              spaceBetween: 10,
+          },
+          576: {
+              slidesPerView: 2,
+              spaceBetween: 10,
+          },
+          768: {
+              slidesPerView: 3,
+              spaceBetween: 15,
+          },
+          991: {
+              slidesPerView: 4,
+              spaceBetween: 20,
+          },
+          1200: {
+              slidesPerView: 6,
+              spaceBetween: 25,
+          },
+          1480: {
+              slidesPerView: 8,
+              spaceBetween: 30,
+          },
+      },
+  });
+  };
+  initWorkspaceAppsSlider();
     // CLEANUP EVENT LISTENERS
     return () => {
       $(window).off('scroll', handleHeaderScroll);
@@ -298,7 +347,6 @@ function App() {
       }
     };
   }, []);
-
   return (
     <div className="App">
       <Header />
@@ -308,9 +356,9 @@ function App() {
       <Manage />
       <Benefits />
       <Faq />
+      <BusinessWorkspace />
       <Footer />
     </div>
   );
 }
-
 export default App;

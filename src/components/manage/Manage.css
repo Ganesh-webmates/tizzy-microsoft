@@ -74,7 +74,8 @@
 
 .cloud-center-image img {
     width: 100%;
-    height: 400px;
+    height: 100%;
+    border-radius: 20px;
     display: block;
     object-fit: cover;
     object-position: center;
@@ -101,6 +102,15 @@
     }
 }
 
+@media (max-width: 767px) {
+    .cloud-side-cards {
+        gap: 15px;
+        width: 100%;
+    }
+    .cloud-center-image {
+        height: auto;
+    }
+}
 /* Mobile Responsive */
 @media (max-width: 575px) {
     .cloud-solutions-section {

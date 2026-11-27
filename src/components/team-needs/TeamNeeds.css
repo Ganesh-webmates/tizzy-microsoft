@@ -81,6 +81,14 @@
   }
   
   
+  @media (max-width: 1480px) {
+    .app-icon {
+      width: 40px;
+      height: 40px;
+  }
+  }
+  
+  
   @media (max-width: 767px) {
     .workspace-app-card {
         min-height: auto;

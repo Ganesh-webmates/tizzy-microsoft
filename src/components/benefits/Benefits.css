@@ -64,11 +64,24 @@
     height: 100%;
 }
 /* Tablet */
+@media (max-width: 1480px) {
+    .cloud-card {
+        padding: 15px 15px;
+      }
+      .benefit-card {
+        padding: 15px;
+      }
+      .benefit-bg-icon {
+        width: 80px;
+        height: 80px;
+    }
+}
 @media (max-width: 991px) {
     .benefit-card {
         min-height: 185px;
         padding: 22px;
     }
+   
 }
 
 /* Mobile */
@@ -82,11 +95,5 @@
         padding: 20px;
     }
 
-    .benefit-content h4 {
-        font-size: 16px;
-    }
 
-    .benefit-content p {
-        font-size: 13px;
-    }
 }

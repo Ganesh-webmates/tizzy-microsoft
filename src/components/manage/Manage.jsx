@@ -17,7 +17,7 @@ function Manage() {
                     </div>
                 </div>
                 <div className="row g-3 align-items-stretch mt-5">
-                    <div className="col-lg-3 col-md-6 col-12">
+                    <div className="col-lg-3 col-md-4 col-12 d-flex">
                         <div className="cloud-side-cards">
                             <div className="cloud-card">
                                 <div className="cloud-icon">
@@ -44,14 +44,14 @@ function Manage() {
                     </div>
 
                     {/* Center Column */}
-                    <div className="col-lg-6 col-md-12 col-12">
+                    <div className="col-lg-6 col-md-4 col-12">
                         <div className="cloud-center-image">
                             <img src={teamMeeting} alt="Team meeting" />
                         </div>
                     </div>
 
                     {/* Right Column */}
-                    <div className="col-lg-3 col-md-6 col-12">
+                    <div className="col-lg-3 col-md-4 col-12 d-flex">
                         <div className="cloud-side-cards">
                             <div className="cloud-card">
                                 <div className="cloud-icon">

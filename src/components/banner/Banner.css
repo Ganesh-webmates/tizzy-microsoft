@@ -174,7 +174,7 @@
     display: inline-flex;
     align-items: center;
     gap: 7px;
-    color: var(--c-ffffff);
+    color: var(--c-000000);
     font-size: var(--fs-16);
     font-weight: var(--fw-Regular);
   }
@@ -466,6 +466,7 @@
     border-radius: 10px;
     background: #fff;
     box-shadow: 0 12px 30px rgba(0, 26, 64, .12);
+    overflow: hidden;
   }
   
   .workspace-app {
@@ -505,10 +506,76 @@
     line-height: var(--lh-18);
     font-weight: var(--fw-Medium);
   }
-  
-  .section-spacing {
-    padding: 70px 0px;
-  }
+
   
   /* workspace-plans-section */
-  
+
+  @media (max-width: 1600px) {
+    .workspace-page {
+      height: 800px;
+  }
+  .workspace-hero {
+    height: 100%;
+}
+.workspace-app img {
+  width: 100%;
+  height: 30px;
+}
+.workspace-character {
+  right: 49px;
+}
+  }
+  @media (max-width: 1480px) {
+    .workspace-character {
+      right: 45px;
+    }
+  }
+  @media (max-width: 1280px) {
+    .workspace-character {
+      right: 40px;
+    }
+  }
+  @media (max-width: 1024px) {
+  .workspace-character {
+    right: 0;
+  }
+  .workspace-form {
+    width: 79%;
+  }
+  }
+  @media (max-width: 991px) {
+    .workspace-page {
+      height: 100%;
+    }
+    .workspace-form-wrap {
+      margin-top: 40px;
+  }
+  }
+  @media (max-width: 767px) {
+    .workspace-benefits {
+      gap: 8px 22px;
+      max-width: 100%;
+      padding-top: 15px;
+  }
+  .plan-card {
+    height: auto;
+    margin-bottom: 30px;
+}
+  }
+  @media (max-width: 576px) {
+    .workspace-hero {
+      padding: 20px 0px;
+  }
+  .workspace-app {
+    width: 40px;
+    height: 40px;
+  }
+  .workspace-app img {
+    width: 100%;
+    height: 100%;
+}
+.workspace-app span {
+  display: none;
+}
+
+}

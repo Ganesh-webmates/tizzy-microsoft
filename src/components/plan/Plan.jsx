@@ -398,7 +398,7 @@ function Plan() {
             </div>
           </div>
         </div>
-        <section className="partner-switch section-spacing ">
+        <section className="partner-switch">
         <div className="container">
           <div className="partner-switch-banner position-relative overflow-hidden">
             <div className="partner-switch-banner-bg">
