@@ -182,10 +182,9 @@
   
   @media (max-width: 575.98px) {
     .better-workspace-banner {
-      padding: 48px 16px 32px;
-      border-radius: 28px;
+        padding: 20px 8px 20px;
+        border-radius: 18px;
     }
-  
     .better-workspace-title {
       font-size: var(--fs-32);
       line-height: var(--lh-32);

@@ -1,5 +1,5 @@
 import './Banner.css';
-import Swiper from 'swiper';
+import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import mascot from '../../assets/images/Mascot-01.png';
 import word from '../../assets/images/workspace-tools/Word.png';
@@ -145,76 +145,85 @@ function Banner() {
             </nav>
           </div>
           <div className="desktop-md-none">
-            <div className="workspace-apps workspace-apps-slider swiper-container">
-              <div className="swiper-wrapper">
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                <img src={word} alt="Word icon" />
-                <span>Word</span>
-                </a>
-                </div>
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                  <img src={excel} alt="Excel icon" />
-                  <span>Excel</span>
-                </a>
-                </div>
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                  <img src={powerpoint} alt="Powerpoint icon" />
-                  <span>Powerpoint</span>
-                </a>
-                </div>
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                  <img src={outlook} alt="Outlook icon" />
-                  <span>Outlook</span>
-                </a>
-                </div>
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                  <img src={teams} alt="Teams icon" />
-                  <span>Teams</span>
-                </a>
-                </div>
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                  <img src={loop} alt="Loop icon" />
-                  <span>Loop</span>
-                </a>
-                </div>
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                  <img src={onenote} alt="OneNote icon" />
-                  <span>OneNote</span>
-                </a>
-                </div>
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                  <img src={exchange} alt="Exchange icon" />
-                  <span>Exchange</span>
-                </a>
-                </div>
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                  <img src={onedrive} alt="OneDrive icon" />
-                  <span>OneDrive</span>
-                </a>
-                </div>
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                  <img src={forms} alt="Forms icon" />
-                  <span>Forms</span>
-                </a>
-                </div>
-                <div className="swiper-slide">
-                <a className="workspace-app" href="/" target="_blank" rel="noopener noreferrer">
-                  <img src={defender} alt="Defender icon" />
-                  <span>Defender</span>
-                </a>
-                </div>
-              </div>
-            </div>
+            <Swiper className="workspace-apps workspace-apps-slider">
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={word} alt="Word icon" />
+                        <span>Word</span>
+                    </a>
+                </SwiperSlide>
+
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={excel} alt="Excel icon" />
+                        <span>Excel</span>
+                    </a>
+                </SwiperSlide>
+
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={powerpoint} alt="PowerPoint icon" />
+                        <span>PowerPoint</span>
+                    </a>
+                </SwiperSlide>
+
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={outlook} alt="Outlook icon" />
+                        <span>Outlook</span>
+                    </a>
+                </SwiperSlide>
+
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={teams} alt="Teams icon" />
+                        <span>Teams</span>
+                    </a>
+                </SwiperSlide>
+
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={loop} alt="Loop icon" />
+                        <span>Loop</span>
+                    </a>
+                </SwiperSlide>
+
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={onenote} alt="OneNote icon" />
+                        <span>OneNote</span>
+                    </a>
+                </SwiperSlide>
+
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={exchange} alt="Exchange icon" />
+                        <span>Exchange</span>
+                    </a>
+                </SwiperSlide>
+
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={onedrive} alt="OneDrive icon" />
+                        <span>OneDrive</span>
+                    </a>
+                </SwiperSlide>
+
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={forms} alt="Forms icon" />
+                        <span>Forms</span>
+                    </a>
+                </SwiperSlide>
+
+                <SwiperSlide>
+                    <a className="workspace-app" href="/">
+                        <img src={defender} alt="Defender icon" />
+                        <span>Defender</span>
+                    </a>
+                </SwiperSlide>
+            </Swiper>
+            
           </div>
         </div>
       </div>

@@ -564,8 +564,11 @@
   }
   @media (max-width: 576px) {
     .workspace-hero {
-      padding: 20px 0px;
-  }
+        padding: 20px 0px;
+        border-radius: 10px;
+        background: linear-gradient(90deg, #d9ebff 0%, #5cabff 100%);
+    }
+  
   .workspace-app {
     width: 40px;
     height: 40px;
@@ -577,5 +580,10 @@
 .workspace-app span {
   display: none;
 }
-
+.workspace-form {
+        width: 100%;
+    }
+.workspace-character {
+  display: none;
+}
 }
